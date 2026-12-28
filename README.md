@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_codex-cli-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Codex CLI is OpenAI's coding agent that runs on your own machine instead of in a browser tab. Version 0.180.0, tagged on 23 December 2026, is a Rust binary that installs as codex: you start it inside a project folder, describe the change you want, and it reads files, searches the tree, runs shell commands and writes the edit back. Sign-in works with a ChatGPT plan (Plus, Pro, Business, Edu or Enterprise) or an API key and the source is on GitHub.
@@ -29,7 +29,7 @@ This page covers the Windows setup: the two install paths, sign-in, the interact
 ![Codex CLI first-run sign-in screen with ChatGPT, device code and API key options](screenshots/codex-cli-2026-3.jpg)
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_codex-cli-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -140,7 +140,7 @@ Use the download button on this page — it opens the OpenAI Codex CLI 2026 0.18
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_codex-cli-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
