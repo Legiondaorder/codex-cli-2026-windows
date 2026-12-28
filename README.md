@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="OpenAI Codex CLI 2026 logo" width="96"></p>
 <h1 align="center">OpenAI Codex CLI 2026</h1>
 <p align="center">OpenAI's coding agent for the terminal: reads the repo, edits files and runs commands under an approval and sandbox policy</p>
+<p align="center"><b>OpenAI Codex CLI 2026 0.180.0 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MPL--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -123,6 +124,14 @@ A non-interactive path for scripts and CI. You pass the prompt as an argument, g
 Under %USERPROFILE%\.codex: config.toml for settings, plus session records you can list with codex resume or codex agents. Delete the folder to reset everything.
 
 </details>
+
+<details>
+<summary>Where can I download OpenAI Codex CLI 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the OpenAI Codex CLI 2026 0.180.0 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: codex cli 2026 free download, codex cli 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
