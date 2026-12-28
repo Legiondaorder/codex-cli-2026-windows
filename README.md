@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="OpenAI Codex CLI 2026 logo" width="96"></p>
 <h1 align="center">OpenAI Codex CLI 2026</h1>
 <p align="center">OpenAI's coding agent for the terminal: reads the repo, edits files and runs commands under an approval and sandbox policy</p>
-<p align="center"><b>OpenAI Codex CLI 2026 0.180.0 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>OpenAI Codex CLI 2026 0.180.0 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MPL--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-0.180.0-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -20,37 +22,37 @@ This page covers the Windows setup: the two install paths, sign-in, the interact
 
 ## Screenshots
 
-![Codex CLI session in a terminal showing a prefix search request and the edited index.py](screenshots/codex_cli_session.jpg)
+![Codex CLI session in a terminal showing a prefix search request and the edited index.py](screenshots/codex-cli-2026-2.jpg)
 
-![Codex CLI 0.180.0 after a retry request, with the uploader diff and the pytest summary on screen](screenshots/codex_cli_diff.jpg)
+![Codex CLI 0.180.0 after a retry request, with the uploader diff and the pytest summary on screen](screenshots/codex-cli-2026-1.jpg)
 
-![Codex CLI first-run sign-in screen with ChatGPT, device code and API key options](screenshots/codex_cli_welcome.jpg)
+![Codex CLI first-run sign-in screen with ChatGPT, device code and API key options](screenshots/codex-cli-2026-3.jpg)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Interactive agent loop:** A full-screen terminal interface where each tool call is printed as it happens, so you can read the plan, stop a run mid-turn or send a correction while the agent works.
-
 - **Approvals and sandbox:** Per-action approval prompts sit on top of a filesystem sandbox. Workspace-write sessions now default to automatic approval review, and read-only or full-access modes are one flag away.
-
 - **Edits as patches:** File changes arrive as a patch you can inspect before accepting, and the turn ends with a summary of what changed rather than a wall of prose.
-
 - **AGENTS.md project rules:** A markdown file at the repo root, or in a subfolder, loads into context with build commands, style rules and review checklist items you would otherwise retype every session.
-
 - **codex exec for scripts:** Non-interactive mode for CI and batch jobs. Version 0.180.0 adds --effort, --verbosity and --reasoning-summary, plus service tier and web search controls on local runs.
-
 - **codex review:** Reviews the working tree or a branch without opening the interface. It takes the same effort and reasoning flags as exec.
-
 - **MCP servers:** Connect Model Context Protocol servers with codex mcp, and the tools they expose show up alongside the built-in shell and patch tools. Long-running MCP tasks now report progress live in the TUI.
-
 - **Sessions, resume and fork:** Every session is stored locally. codex resume continues one by name or ID, fork branches it, and codex agents opens a picker across all of them, including while a turn is still running.
-
 - **IDE and desktop companions:** The same agent ships as an extension for VS Code, Cursor and Windsurf, and as a desktop app launched with codex app for people who prefer a window to a terminal.
 
-## How it works
+## What's new in 0.180.0
+
+- **Interactive agent loop**
+- **Approvals and sandbox**
+- **Edits as patches**
+- **AGENTS.md project rules**
+
+## How to install
 
 1. Install from PowerShell with the signed script: irm https://chatgpt.com/codex/install.ps1 | iex. The npm route, npm install -g @openai/codex, does the same job if you already run Node.
 2. Open a new terminal and run codex. On first start you pick a sign-in method: ChatGPT account, device code, or an API key.
@@ -140,6 +142,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: codex cli 2026 · codex cli 2026 free download · codex cli 2026 full version · codex cli 2026 offline installer · codex cli 2026 windows 11 · codex cli 2026 windows 10 · codex cli 2026 setup · codex cli 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
