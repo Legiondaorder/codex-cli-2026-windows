@@ -34,7 +34,6 @@ This page covers the Windows setup: the two install paths, sign-in, the interact
 
 ## Features
 
-
 - **Interactive agent loop:** A full-screen terminal interface where each tool call is printed as it happens, so you can read the plan, stop a run mid-turn or send a correction while the agent works.
 - **Approvals and sandbox:** Per-action approval prompts sit on top of a filesystem sandbox. Workspace-write sessions now default to automatic approval review, and read-only or full-access modes are one flag away.
 - **Edits as patches:** File changes arrive as a patch you can inspect before accepting, and the turn ends with a summary of what changed rather than a wall of prose.
@@ -134,7 +133,6 @@ Use the download button on this page — it opens the OpenAI Codex CLI 2026 0.18
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -142,9 +140,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_codex-cli-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: codex cli 2026 · codex cli 2026 free download · codex cli 2026 full version · codex cli 2026 offline installer · codex cli 2026 windows 11 · codex cli 2026 windows 10 · codex cli 2026 setup · codex cli 2026 x64*
 
 ## Credits
 
